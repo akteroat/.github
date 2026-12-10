@@ -25,8 +25,6 @@ Am BMD-Server läuft ein kleiner Windows-Dienst (`NT SERVICE\aktero`, ohne Admin
 - **Verfügbare Leseabfragen:** `liste_klienten`, `saldenliste`, `offene_posten` (in Vorbereitung: `wirtschaftsjahre`, `kontenstamm`, `journal`).
 - **REST-API (`/v1`):** Dieselben lesenden Abfragen für interne Auswertungen und eigene Workflows, z. B. `GET /v1/connections/{anschluss}/clients/{klient}/balances`.
 
-*Hinweis zu BMD Cloud: aktero setzt voraus, dass der Dienst auf dem Server mit BMD NTCS installiert werden darf (eigener Kanzleiserver oder IT-Partner). In der BMD Cloud ist das nach heutigem Stand nicht möglich.*
-
 ## Links
 
 - Website: [aktero.at](https://aktero.at)
